@@ -1,0 +1,10 @@
+name: My-salutation
+
+on: [push]  # Meaning: Run this every time when I commit code
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Congratulation
+        run: echo "Hello! I am your first CI process!"
